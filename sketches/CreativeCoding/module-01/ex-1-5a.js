@@ -1,0 +1,10 @@
+createCanvas(400,400);
+background("black");
+square(0, 200, 200);
+square(200, 0, 200);
+circle(100, 100, 150);
+fill("black");
+circle(300, 100, 150);
+circle(100, 300, 150);
+fill("white");
+circle(300, 300, 150);

@@ -1,0 +1,12 @@
+{
+  "include": [
+    "*.js",
+    "**/*.js",
+    "*.ts",
+    "**/.ts",
+    "common/*.js",
+    "import/*.js",
+    "c:\\Users\\lenne\\.vscode\\extensions\\peterdickx.live-p5-launcher-1.3.1\\p5types\\global.d.ts",
+    "c:\\Users\\lenne\\.vscode\\extensions\\peterdickx.live-p5-launcher-1.3.1\\p5types\\p5helper.d.ts"
+  ]
+}
